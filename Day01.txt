@@ -1,0 +1,20 @@
+1. git에 회원가입 완료
+ http://github.com
+ 왠만한면 구글 계정으로 회원가입
+ 그래야 비번 찾기 쉬움
+
+ 2.구글에서 git scm
+ http://git-scm.com/ downloads
+윈도우 버젼 받아서 next 눌러서 설치 완료
+그런데, 아걸  그냥 콘솔에서 사용하려면
+명령어 35가지를 다 외워야 해서 사용하기 어려움
+
+3. vs code를 설치 완료
+
+윈도우 버젼 다운후, next 눌러서 설지
+코딩 ide(편집기)를 설치 완료
+이걸로 웹 ,앱 ,인공지능 , git 다 할수 있음
+(javascript, typescript, python) (예왜 c#)
+
+CTRL + J 터미널 여는 명령어
+왼쪽 SHIFT + Ins 붙여넣기
